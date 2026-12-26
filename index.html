@@ -1,15 +1,396 @@
 <!DOCTYPE html>
-<html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Search Console doğrulamasını meta etiketiyle yaptıysan etiketini hemen buraya yapıştır -->
+
+    <title>Cay Kamyonu Simulator | Official Homepage</title>
+
+    <meta name="description" content="Cay Kamyonu Simulator is a mobile truck driving and cargo transport simulation game set on the Black Sea roads, developed by Lusnika.">
+    <meta name="theme-color" content="#10151c">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #10151c;
+            color: #ffffff;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            border-bottom: 1px solid #26313d;
+        }
+
+        .brand {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #FFFFFF;
+            letter-spacing: 1px;
+        }
+
+        .developer {
+            color: #aab5c1;
+            font-size: 13px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        nav a {
+            color: #c2cbd4;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.2s;
+        }
+
+        nav a:hover {
+            color: #FFFFFF;
+        }
+
+        .hero {
+            min-height: 400px;
+            padding: 85px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #172b2a, #10151c 75%);
+            border-bottom: 1px solid #1e2c38;
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 6vw, 52px);
+            margin-bottom: 18px;
+        }
+
+        .hero h1 span {
+            color: #FFFFFF;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: 0 auto 14px;
+            color: #c2cbd4;
+            font-size: 16px;
+        }
+
+        .hero .sub-en {
+            color: #95a4b3;
+            font-size: 15px;
+            margin-bottom: 28px;
+        }
+
+        .hero-actions {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 13px 25px;
+            background: #FFFFFF;
+            color: #10151c;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .button:hover {
+            background: #49bd83;
+            transform: translateY(-2px);
+        }
+
+        .button-secondary {
+            display: inline-block;
+            padding: 13px 22px;
+            background: transparent;
+            color: #FFFFFF;
+            border: 1px solid #365447;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .button-secondary:hover {
+            background: #203b30;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 60px 25px;
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        h2 {
+            font-size: 24px;
+            margin-bottom: 16px;
+            color: #FFFFFF;
+        }
+
+        h3 {
+            font-size: 17px;
+            margin: 18px 0 10px;
+            color: #ffffff;
+        }
+
+        section p {
+            color: #c2cbd4;
+            margin-bottom: 12px;
+        }
+
+        .info-card {
+            background: #19232e;
+            border: 1px solid #2a3947;
+            border-radius: 12px;
+            padding: 25px;
+            margin-top: 16px;
+        }
+
+        .feature-list {
+            margin: 10px 0 16px 20px;
+            color: #c2cbd4;
+        }
+
+        .feature-list li {
+            margin-bottom: 8px;
+        }
+
+        .divider {
+            border: none;
+            border-top: 1px solid #2a3947;
+            margin: 20px 0;
+        }
+
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 18px;
+        }
+
+        .links a {
+            color: #FFFFFF;
+            text-decoration: none;
+            padding: 10px 16px;
+            border: 1px solid #365447;
+            border-radius: 7px;
+            transition: 0.2s;
+        }
+
+        .links a:hover {
+            background: #203b30;
+        }
+
+        .contact-email {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-email:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            border-top: 1px solid #26313d;
+            color: #84919e;
+            font-size: 13px;
+        }
+
+        .footer-links {
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        .footer-links a {
+            color: #aab5c1;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            color: #FFFFFF;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .hero {
+                padding: 65px 20px;
+            }
+        }
+    </style>
+</head>
+
 <body>
 
-<h1>Lusnika Developer Website</h1>
+    <header>
+        <div class="brand">
+            <div class="logo">LUSNIKA</div>
+            <div class="developer">Game Developer</div>
+        </div>
+        <nav>
+            <a href="#about">About / Hakkında</a>
+            <a href="#oauth">Google OAuth</a>
+            <a href="https://berkecvlk.github.io/privacy.html">Privacy Policy</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-<p>There will some good stuff.</p>
+    <div class="hero">
+        <h1>Cay Kamyonu <span>Simulator</span></h1>
 
-<a href="https://play.google.com/store/apps/details?id=com.lusnika.caykamyonusim">Tea Truck Simulator Play Store</a>
-<a href="https://berkecvlk.github.io/privacy.html">Privacy Policy</a>
-<a href="https://berkecvlk.github.io/account.html">Account Deletion</a>
+        <p>
+            Karadeniz'in eşsiz yollarında kamyon sürmeye hazır mısın?
+            Yüklerini taşı, farklı araçları kullan ve çok oyunculu modda diğer şoförlerle buluş.
+        </p>
+
+        <p class="sub-en">
+            A mobile truck driving and cargo transport simulation game inspired by the Black Sea region,
+            featuring realistic vehicle physics, cargo deliveries, leaderboards, and online multiplayer.
+        </p>
+
+        <div class="hero-actions">
+            <a class="button"
+               href="https://play.google.com/store/apps/details?id=com.lusnika.caykamyonusim"
+               target="_blank"
+               rel="noopener noreferrer">
+                Google Play'de Oyna
+            </a>
+            <a class="button-secondary"
+               href="https://berkecvlk.github.io/privacy.html">
+                Privacy Policy
+            </a>
+        </div>
+    </div>
+
+    <main>
+
+        <section id="about">
+            <h2>About the App / Uygulama Hakkında</h2>
+
+            <p>
+                <strong>Cay Kamyonu Simulator</strong> is a mobile truck simulation game developed by Lusnika.
+                Players drive heavy trucks and commercial vehicles across steep Black Sea roads, complete cargo
+                delivery jobs, customize vehicles, compete on monthly leaderboards, and drive together in
+                online multiplayer rooms.
+            </p>
+
+            <p>
+                <strong>Çay Kamyonu Simulator</strong>, Karadeniz bölgesinden ilham alan yolları, gerçekçi
+                sürüş mekanikleri, yük taşıma görevleri, araç özelleştirme, aylık lider tablosu ve çok oyunculu
+                odalarıyla kapsamlı bir mobil kamyon simülasyonu deneyimi sunar.
+            </p>
+        </section>
+
+        <section id="oauth">
+            <h2>Google Sign-In &amp; OAuth Data Usage / Google ile Giriş Kullanımı</h2>
+
+            <div class="info-card">
+                <h3>Why Cay Kamyonu Simulator Uses Google OAuth (English)</h3>
+                <p>
+                    Cay Kamyonu Simulator uses Google Sign-In (OAuth 2.0) via Firebase Authentication solely to
+                    allow players to securely create an account and sign in to online multiplayer features.
+                </p>
+                <ul class="feature-list">
+                    <li><strong>Data Accessed:</strong> Only basic authentication identity information (Google ID token and email address) required to create and verify the player's game account.</li>
+                    <li><strong>Purpose of Use:</strong> Syncing player profiles, delivery counts, leaderboard rankings, and enabling secure access to multiplayer rooms.</li>
+                    <li><strong>No Unauthorized Use:</strong> Google account data is never sold, shared with third parties for marketing, or used for advertising personalization.</li>
+                    <li><strong>Account Control:</strong> Players can permanently delete their account and associated data directly in-game or via our <a class="contact-email" href="https://berkecvlk.github.io/account.html">Account Deletion</a> page.</li>
+                </ul>
+
+                <hr class="divider">
+
+                <h3>Google ile Giriş Kullanımı (Türkçe)</h3>
+                <p>
+                    Çay Kamyonu Simulator, oyuncuların çevrimiçi çok oyunculu modlara ve lider tablosuna
+                    güvenli şekilde erişebilmesi için Firebase Authentication üzerinden Google ile Giriş (OAuth)
+                    kullanır.
+                </p>
+                <p>
+                    Yalnızca hesap oluşturma ve kimlik doğrulama için gerekli temel hesap bilgileri (e-posta ve
+                    kimlik belirteci) işlenir. Google hesap verileri reklam kişiselleştirmesi veya pazarlama
+                    amacıyla kullanılmaz.
+                </p>
+            </div>
+        </section>
+
+        <section id="links">
+            <h2>Official Links / Bağlantılar</h2>
+
+            <div class="links">
+                <a href="https://play.google.com/store/apps/details?id=com.lusnika.caykamyonusim"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Google Play Store
+                </a>
+
+                <a href="https://berkecvlk.github.io/privacy.html">
+                    Privacy Policy
+                </a>
+
+                <a href="https://berkecvlk.github.io/account.html">
+                    Account Deletion
+                </a>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Developer &amp; Support / Geliştirici ve İletişim</h2>
+
+            <p>
+                Lusnika is an independent mobile game studio focused on vehicle simulation games.
+                For support, privacy inquiries, or account assistance regarding <strong>Cay Kamyonu Simulator</strong>,
+                please contact us at:
+                <a class="contact-email" href="mailto:lusnikadev@gmail.com">lusnikadev@gmail.com</a>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="https://berkecvlk.github.io/">Home</a>
+            <a href="https://berkecvlk.github.io/privacy.html">Privacy Policy</a>
+            <a href="https://berkecvlk.github.io/account.html">Account Deletion</a>
+            <a href="mailto:lusnikadev@gmail.com">lusnikadev@gmail.com</a>
+        </div>
+        © 2026 Lusnika Developer. All rights reserved. - Cay Kamyonu Simulator
+    </footer>
 
 </body>
 </html>
-

@@ -3,40 +3,370 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hizmet Şartları - Çay Kamyonu Simülatörü</title>
+
+    <title>Cay Kamyonu Simulator | Terms of Service</title>
+
+    <meta name="description" content="Terms of Service for Cay Kamyonu Simulator mobile game developed by Lusnika.">
+    <meta name="theme-color" content="#10151c">
+
     <style>
-        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; color: #333; }
-        h1, h2 { color: #2c3e50; }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #10151c;
+            color: #ffffff;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            border-bottom: 1px solid #26313d;
+        }
+
+        .brand {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #FFFFFF;
+            letter-spacing: 1px;
+            text-decoration: none;
+        }
+
+        .developer {
+            color: #aab5c1;
+            font-size: 13px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        nav a {
+            color: #c2cbd4;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.2s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #FFFFFF;
+            font-weight: bold;
+        }
+
+        .hero {
+            padding: 65px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #172b2a, #10151c 75%);
+            border-bottom: 1px solid #1e2c38;
+        }
+
+        .hero h1 {
+            font-size: clamp(28px, 5vw, 44px);
+            margin-bottom: 14px;
+        }
+
+        .hero p {
+            max-width: 680px;
+            margin: 0 auto 22px;
+            color: #c2cbd4;
+            font-size: 16px;
+        }
+
+        .lang-switch {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .button-secondary {
+            display: inline-block;
+            padding: 10px 18px;
+            background: transparent;
+            color: #FFFFFF;
+            border: 1px solid #365447;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .button-secondary:hover {
+            background: #203b30;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 55px 25px;
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        h2 {
+            font-size: 24px;
+            margin-bottom: 16px;
+            color: #FFFFFF;
+        }
+
+        h3 {
+            font-size: 18px;
+            margin: 22px 0 10px;
+            color: #FFFFFF;
+        }
+
+        p {
+            color: #c2cbd4;
+            margin-bottom: 12px;
+        }
+
+        .info-card {
+            background: #19232e;
+            border: 1px solid #2a3947;
+            border-radius: 12px;
+            padding: 30px;
+            margin-top: 14px;
+        }
+
+        .info-card h3:first-child {
+            margin-top: 0;
+        }
+
+        .inline-link {
+            color: #FFFFFF;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+
+        .inline-link:hover {
+            color: #49bd83;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            border-top: 1px solid #26313d;
+            color: #84919e;
+            font-size: 13px;
+        }
+
+        .footer-links {
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        .footer-links a {
+            color: #aab5c1;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            color: #FFFFFF;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .hero {
+                padding: 50px 20px;
+            }
+
+            .info-card {
+                padding: 20px;
+            }
+        }
     </style>
 </head>
+
 <body>
 
-    <h1>Hizmet Şartları (Terms of Service)</h1>
-    <p><strong>Son Güncelleme Tarihi:</strong> 8 Kasım 2026</p>
+    <header>
+        <div class="brand">
+            <a href="https://berkecvlk.github.io/" class="logo">LUSNIKA</a>
+            <div class="developer">Game Developer</div>
+        </div>
+        <nav>
+            <a href="https://berkecvlk.github.io/">Home</a>
+            <a href="https://berkecvlk.github.io/privacy.html">Privacy Policy</a>
+            <a href="https://berkecvlk.github.io/terms.html" class="active">Terms of Service</a>
+            <a href="https://berkecvlk.github.io/account.html">Account Deletion</a>
+        </nav>
+    </header>
 
-    <h2>1. Kabul Edilme</h2>
-    <p>"Çay Kamyonu Simülatörü" (bundan böyle "Oyun" veya "Uygulama" olarak anılacaktır) oyununu indirerek, kurarak veya kullanarak bu Hizmet Şartları'nı kabul etmiş sayılırsınız. Bu şartları kabul etmiyorsanız, lütfen Oyunu cihazınızdan kaldırın.</p>
+    <div class="hero">
+        <h1>Terms of Service</h1>
+        <p>Cay Kamyonu Simulator — Last Updated / Son Güncelleme Tarihi: 8 Kasım 2026</p>
+        <div class="lang-switch">
+            <a href="#tr" class="button-secondary">Türkçe</a>
+            <a href="#en" class="button-secondary">English</a>
+        </div>
+    </div>
 
-    <h2>2. Hizmetin Sağlanması ve Kullanımı</h2>
-    <p>Oyun, kullanıcılara sanal bir kamyon simülasyonu deneyimi sunar. Oyun içindeki çok oyunculu (multiplayer) modlar ve çevrimiçi özellikler internet bağlantısı gerektirir. Kullanıcılar, Oyun içindeki hesaplarını güvende tutmaktan sorumludur. Hile kullanımı, diğer oyuncuları rahatsız edici davranışlar veya sunucu (Firebase/Fusion) sistemlerine zarar verecek yetkisiz erişim denemeleri hesabınızın kalıcı olarak yasaklanmasına neden olabilir.</p>
+    <main>
 
-    <h2>3. Üçüncü Taraf Hizmetleri ve Reklamlar</h2>
-    <p>Oyun ücretsiz olarak sunulmakta olup, maliyetleri karşılamak amacıyla uygulama içi reklamlar (Google AdMob vb.) içermektedir. Oyunu kullanarak, bu reklamların cihazınızda gösterilmesini kabul etmiş olursunuz. Ayrıca, oyun verilerinin kaydedilmesi, çok oyunculu eşleştirmeler ve analitik hizmetler için Firebase ve Photon Fusion gibi üçüncü taraf altyapıları kullanılmaktadır. Bu üçüncü taraf hizmetlerinin kendi gizlilik politikaları ve hizmet şartları geçerlidir.</p>
+        <section id="tr">
+            <h2>Hizmet Şartları (Türkçe)</h2>
+            <div class="info-card">
+                <h3>1. Kabul Edilme</h3>
+                <p>
+                    <strong>Cay Kamyonu Simulator</strong> (bundan böyle "Oyun" veya "Uygulama" olarak anılacaktır) oyununu
+                    indirerek, kurarak veya kullanarak bu Hizmet Şartları'nı kabul etmiş sayılırsınız. Bu şartları kabul
+                    etmiyorsanız, lütfen Oyunu cihazınızdan kaldırın.
+                </p>
 
-    <h2>4. Fikri Mülkiyet</h2>
-    <p>Oyunun tasarımı, kodları, grafikleri, sesleri ve tüm içeriği (açık kaynaklı ve lisanslı üçüncü taraf materyalleri hariç) geliştiriciye aittir. Oyunun tersine mühendislik yapılması, kaynak kodlarının kopyalanması veya ticari amaçla izinsiz dağıtılması yasaktır.</p>
+                <h3>2. Hizmetin Sağlanması ve Kullanımı</h3>
+                <p>
+                    Oyun, kullanıcılara sanal bir kamyon simülasyonu deneyimi sunar. Oyun içindeki çok oyunculu (multiplayer)
+                    modlar ve çevrimiçi özellikler internet bağlantısı gerektirir. Kullanıcılar, Oyun içindeki hesaplarını
+                    güvende tutmaktan sorumludur. Hile kullanımı, diğer oyuncuları rahatsız edici davranışlar veya sunucu
+                    (Firebase/Fusion) sistemlerine zarar verecek yetkisiz erişim denemeleri hesabınızın kalıcı olarak
+                    yasaklanmasına neden olabilir.
+                </p>
 
-    <h2>5. Sorumluluğun Sınırlandırılması</h2>
-    <p>Bu Oyun "olduğu gibi" sağlanır. Geliştirici, oyunun kesintisiz çalışacağını, tamamen hatasız (bug-free) olacağını veya belirli bir cihazda kesinlikle çalışacağını garanti etmez. Oyunun kullanımından doğabilecek veri kaybı, cihaz hasarı veya diğer dolaylı zararlardan geliştirici sorumlu tutulamaz.</p>
+                <h3>3. Üçüncü Taraf Hizmetleri ve Reklamlar</h3>
+                <p>
+                    Oyun ücretsiz olarak sunulmakta olup, maliyetleri karşılamak amacıyla uygulama içi reklamlar (Google AdMob vb.)
+                    içermektedir. Oyunu kullanarak bu reklamların cihazınızda gösterilmesini kabul etmiş olursunuz. Ayrıca oyun
+                    verilerinin kaydedilmesi, çok oyunculu eşleştirmeler ve analitik hizmetler için Firebase ve Photon Fusion gibi
+                    üçüncü taraf altyapıları kullanılmaktadır. Bu üçüncü taraf hizmetlerinin kendi gizlilik politikaları ve hizmet
+                    şartları geçerlidir.
+                </p>
 
-    <h2>6. Kullanıcı Tarafından Oluşturulan İçerik</h2>
-    <p>Oyun içi sohbet (chat) veya çok oyunculu (multiplayer) modlarda diğer oyuncularla iletişim kurarken küfür, nefret söylemi, ayrımcılık veya yasa dışı içerik paylaşmak kesinlikle yasaktır. Bu tür davranışlar tespit edildiğinde kullanıcının sunucu erişimi sonlandırılır.</p>
+                <h3>4. Fikri Mülkiyet</h3>
+                <p>
+                    Oyunun tasarımı, kodları, grafikleri, sesleri ve tüm içeriği (açık kaynaklı ve lisanslı üçüncü taraf
+                    materyalleri hariç) geliştiriciye aittir. Oyunun tersine mühendislik yapılması, kaynak kodlarının kopyalanması
+                    veya ticari amaçla izinsiz dağıtılması yasaktır.
+                </p>
 
-    <h2>7. Değişiklikler</h2>
-    <p>Geliştirici, bu Hizmet Şartları'nı önceden haber vermeksizin dilediği zaman değiştirme hakkını saklı tutar. Değişiklikler bu sayfada güncellendiği andan itibaren geçerli sayılır.</p>
+                <h3>5. Sorumluluğun Sınırlandırılması</h3>
+                <p>
+                    Bu Oyun "olduğu gibi" sağlanır. Geliştirici, oyunun kesintisiz çalışacağını, tamamen hatasız (bug-free)
+                    olacağını veya belirli bir cihazda kesinlikle çalışacağını garanti etmez. Oyunun kullanımından doğabilecek
+                    veri kaybı, cihaz hasarı veya diğer dolaylı zararlardan geliştirici sorumlu tutulamaz.
+                </p>
 
-    <h2>8. İletişim</h2>
-    <p>Bu Hizmet Şartları ile ilgili herhangi bir sorunuz varsa, lütfen bizimle şu adres üzerinden iletişime geçin: <strong> lusnikadev@gmail.com</strong></p>
+                <h3>6. Kullanıcı Tarafından Oluşturulan İçerik</h3>
+                <p>
+                    Oyun içi sohbet (chat) veya çok oyunculu (multiplayer) modlarda diğer oyuncularla iletişim kurarken küfür,
+                    nefret söylemi, ayrımcılık veya yasa dışı içerik paylaşmak kesinlikle yasaktır. Bu tür davranışlar tespit
+                    edildiğinde kullanıcının sunucu erişimi sonlandırılır.
+                </p>
+
+                <h3>7. Değişiklikler</h3>
+                <p>
+                    Geliştirici, bu Hizmet Şartları'nı önceden haber vermeksizin dilediği zaman değiştirme hakkını saklı tutar.
+                    Değişiklikler bu sayfada güncellendiği andan itibaren geçerli sayılır.
+                </p>
+
+                <h3>8. İletişim</h3>
+                <p>
+                    Bu Hizmet Şartları ile ilgili herhangi bir sorunuz varsa, lütfen bizimle şu adres üzerinden iletişime geçin:
+                    <a class="inline-link" href="mailto:lusnikadev@gmail.com">lusnikadev@gmail.com</a>
+                </p>
+            </div>
+        </section>
+
+        <section id="en">
+            <h2>Terms of Service (English)</h2>
+            <div class="info-card">
+                <h3>1. Acceptance of Terms</h3>
+                <p>
+                    By downloading, installing, or using <strong>Cay Kamyonu Simulator</strong> (hereinafter referred to as the
+                    "Game" or "Application"), you agree to be bound by these Terms of Service. If you do not agree to these terms,
+                    please uninstall the Game from your device.
+                </p>
+
+                <h3>2. Provision and Use of the Service</h3>
+                <p>
+                    The Game provides users with a virtual truck driving simulation experience. Online multiplayer modes and
+                    related online features require an active internet connection. Users are responsible for maintaining the
+                    security of their accounts. Cheating, harassing other players, or attempting unauthorized access that could
+                    harm server infrastructure (Firebase/Photon Fusion) may result in permanent account suspension or termination.
+                </p>
+
+                <h3>3. Third-Party Services and Advertisements</h3>
+                <p>
+                    The Game is offered free of charge and displays in-app advertisements (such as Google AdMob) to support
+                    development and operational costs. By using the Game, you agree to the display of these advertisements on
+                    your device. Additionally, third-party services such as Firebase and Photon Fusion are used for data storage,
+                    authentication, analytics, and multiplayer connectivity. Each third-party provider is governed by its own
+                    privacy policy and terms of service.
+                </p>
+
+                <h3>4. Intellectual Property</h3>
+                <p>
+                    All designs, source code, graphics, audio, and content within the Game (excluding open-source and licensed
+                    third-party assets) belong to the developer (Lusnika). Reverse engineering, copying source code, or
+                    unauthorized commercial distribution of the Game is strictly prohibited.
+                </p>
+
+                <h3>5. Limitation of Liability</h3>
+                <p>
+                    This Game is provided "as is" without warranties of any kind. The developer does not guarantee uninterrupted
+                    availability, error-free operation, or compatibility with every device. The developer shall not be held liable
+                    for any data loss, device damage, or indirect damages resulting from the use of the Game.
+                </p>
+
+                <h3>6. User-Generated Content</h3>
+                <p>
+                    When communicating with other players via in-game chat or multiplayer modes, sharing profanity, hate speech,
+                    discrimination, or illegal content is strictly prohibited. Violating these rules will result in suspension or
+                    termination of online server access.
+                </p>
+
+                <h3>7. Changes to Terms</h3>
+                <p>
+                    The developer reserves the right to modify these Terms of Service at any time without prior notice. Any
+                    updates take effect immediately upon being posted on this page.
+                </p>
+
+                <h3>8. Contact</h3>
+                <p>
+                    If you have any questions regarding these Terms of Service, please contact us at:
+                    <a class="inline-link" href="mailto:lusnikadev@gmail.com">lusnikadev@gmail.com</a>
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="https://berkecvlk.github.io/">Home</a>
+            <a href="https://berkecvlk.github.io/privacy.html">Privacy Policy</a>
+            <a href="https://berkecvlk.github.io/terms.html">Terms of Service</a>
+            <a href="https://berkecvlk.github.io/account.html">Account Deletion</a>
+            <a href="mailto:lusnikadev@gmail.com">lusnikadev@gmail.com</a>
+        </div>
+        © 2026 Lusnika Developer. All rights reserved. - Cay Kamyonu Simulator
+    </footer>
 
 </body>
 </html>
